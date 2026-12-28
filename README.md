@@ -4,7 +4,7 @@ Oracle EPM Consultant (FCCS, PBCS, Narrative Reporting) and systems programmer.
 I work with software engineering applied to data and financial systems:
 metadata governance, automation and data validation.
 
-Bachelor's degree in Information Systems and Technologist degree in Database Technology (PUC Minas).
+Bachelor's degree in Information Systems and Technologist degree in Database Technology.
 
 ## Stack
 Oracle EPM · Python · Java · SQL · Power BI · DAX · Streamlit · Databricks · Git
