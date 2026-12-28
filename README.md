@@ -1,6 +1,6 @@
 # Marcella Cardoso
 
-**Oracle EPM Consultant · Software engineering applied to data and financial systems**
+**Software Engineer · Oracle EPM Consultant (PBCS) · Python, Java and SQL for data and financial systems**
 
 Minas Gerais, Brazil
 
@@ -9,12 +9,12 @@ Minas Gerais, Brazil
 ---
 
 ## About me
-I'm an Oracle EPM consultant and systems programmer. I build and support financial planning and consolidation systems, and I use software engineering practices to make them more reliable, standardized and automated.
+I'm a software engineer and Oracle EPM consultant. I build and support financial planning systems, and I use software engineering practices to make them more reliable, standardized and automated.
 
 Bachelor's degree in Information Systems and Technologist degree in Database Technology.
 
 ## What I do
-**Oracle EPM Cloud**: Planning (PBCS), Financial Consolidation and Close (FCCS) and Narrative Reporting for corporate clients.
+**Oracle EPM Cloud**: Planning (PBCS) support and maintenance for corporate clients.
 
 **Metadata governance**: standardization of dimensions, members and variables across applications.
 
@@ -38,7 +38,6 @@ Bachelor's degree in Information Systems and Technologist degree in Database Tec
 | [NPS Comment Classifier](https://github.com/marcellascardoso/nps-comment-classifier) | Classifies customer comments by topic and sends only the uncertain ones to manual review. On synthetic data: 98.2% accuracy on the auto-labelled comments, with 86% labelled automatically | Python, scikit-learn |
 | [EPM Metadata Validator](https://github.com/marcellascardoso/epm-metadata-validator) | CLI that checks dimension metadata files before import: duplicates, orphans, hierarchy cycles, naming and storage rules | Python |
 | [Loan Amortization Calculator](https://github.com/marcellascardoso/loan-amortization-java) | Price and SAC schedules with exact BigDecimal arithmetic and a JUnit 5 test suite | Java 21, Maven |
-| [PUC Invest](https://github.com/Tecnologia-em-Banco-de-Dados-PUC-Minas/eixo5_grupo4_20252) | Team project with ETL, a Streamlit dashboard and a RAG assistant | Python, Streamlit |
 
 ## Let's connect
 Open to conversations about Oracle EPM, financial systems and data engineering. [LinkedIn](https://linkedin.com/in/marcellacardoso)
